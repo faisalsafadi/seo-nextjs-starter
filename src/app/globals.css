@@ -320,10 +320,6 @@ p {
   margin-top: 30px;
 }
 
-/* Sur mobile : le 3ème bouton prend toute la largeur */
-.hero-buttons .button:nth-child(3) {
-  width: 100%;
-}
 .hero-note {
   display: flex;
   gap: 10px;
@@ -1222,8 +1218,8 @@ p {
     padding: 10px 15px;
   }
 
-  /* Optionnel : un peu plus d’espace au-dessus du 3ème bouton */
-  .hero-buttons .button:nth-child(3) {
+  .hero-buttons .button-open-source {
+    width: 100%;
     margin-top: 4px;
   }
 

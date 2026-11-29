@@ -260,7 +260,8 @@ export default function Home() {
               </p>
               <p className="pl-8">
                 expertise: [<span className="text-green-400">'SEO'</span>,{' '}
-                <span className="text-green-400">'Performance'</span>],
+                <span className="text-green-400">'Performance'</span>,{' '}
+                <span className="text-green-400">'n8n'</span>],
               </p>
               <p className="pl-4">{'}'},</p>
 
